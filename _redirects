@@ -1,0 +1,2 @@
+# "/" serves index.html (same as Vercel).
+/ /index.html 200

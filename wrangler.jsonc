@@ -1,0 +1,12 @@
+{
+  // Pahina Bonus Vault on Cloudflare Workers: static files only, no Worker code, Free plan.
+  // Custom domain (bonus.pahinabuilder.com) is added in the Cloudflare dashboard (Settings, Domains & Routes).
+  "name": "pahina-bonus-vault",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./",
+    // Same URLs as Vercel: /page.html stays /page.html. "/" serves index.html through _redirects.
+    "html_handling": "none",
+    "not_found_handling": "none"
+  }
+}
