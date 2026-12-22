@@ -316,7 +316,7 @@ var EDITION = (function () {
   try { e = localStorage.getItem('pbv_edition') || ''; } catch (x) {}
   return e === 'builder' ? 'builder' : 'suite';
 })();
-var PAHINA_APP_URL = EDITION === 'builder' ? 'https://pahinabuilder.vercel.app/' : 'https://pahinabuilder-suite.vercel.app/';
+var PAHINA_APP_URL = EDITION === 'builder' ? 'https://pahinabuilder.vercel.app/' : 'https://app.pahinabuilder.com/';
 var PRODUCT_NAME = EDITION === 'builder' ? 'Pahina Builder' : 'Pahina Builder Suite';
 document.addEventListener('DOMContentLoaded', function () { $$('[data-product]').forEach(function (e) { e.textContent = PRODUCT_NAME; }); });
 var IC = {
